@@ -44,6 +44,20 @@ A Flutter-based recipe book application developed as part of the Virtual Works A
 - `test/` – Tests
 - `android/`, `ios/`, `web/` – Platform-specific files
 
+## Screenshots
+
+### Home Screen – Portrait
+![Tasty Bites - Home Screen Portrait](screenshots/homescreen-portrait.png)
+
+### Home Screen – Landscape
+![Tasty Bites - Home Screen Landscape](screenshots/homescreen-landscape.png)
+
+### Recipe Details
+![Tasty Bites - Recipe Details](screenshots/recipe_details.png)
+
+### Favourites
+![Tasty Bites - Favourites](screenshots/favourites.png)
+
 ---
 
 Developed by Mohamed Ijaz  
